@@ -1,7 +1,25 @@
 {
   "lives": [
     {
+      "name": "Guovin",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "ua": "",
+      "source": "X4更新专用接口"
+    },
+    {
+      "name": "superiptv",
+      "url": "http://127.0.0.1:5266/iptv.m3u",
+      "ua": "",
+      "source": "摸鱼"
+    },
+    {
       "name": "Kimentanm",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "潇洒"
+    },
+    {
+      "name": "Kimentanm1线",
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "嗷呜"
@@ -35,24 +53,6 @@
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "嗷呜"
-    },
-    {
-      "name": "Guovin",
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-      "ua": "",
-      "source": "X4菠菜pro"
-    },
-    {
-      "name": "superiptv",
-      "url": "http://127.0.0.1:5266/iptv.m3u",
-      "ua": "",
-      "source": "摸鱼"
-    },
-    {
-      "name": "Kimentanm1线",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
-      "source": "潇洒"
     },
     {
       "name": "Supprise",
